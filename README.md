@@ -14,12 +14,19 @@ npm install
 
 After that:
 
+<img src="images/tables/README/after-that.webp" width="700" alt="Table: What to do next (npm start, npm test, npm run build, npm run watch)">
+
+<details><summary>Table as text (to search, copy and use the links)</summary>
+
+<!-- title: What to do next -->
 | Command         | What it does                                                                                     |
 |-----------------|--------------------------------------------------------------------------------------------------|
 | `npm start`     | serves the application on <http://localhost:4200> and reloads the page when you save a file      |
 | `npm test`      | runs the tests with [Vitest](https://vitest.dev/), and again after each change                   |
 | `npm run build` | writes the optimized application to `dist/`                                                      |
 | `npm run watch` | builds without optimizing, and again after each change                                           |
+
+</details>
 
 These are short names for `ng serve`, `ng test` and `ng build`, defined in `package.json`. They use the Angular
 CLI from `node_modules`, so you don't have to install it globally. For any other CLI command, put `npx` in front:
